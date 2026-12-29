@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #e9edf1;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature Moviesda.Mobi vertical-striped sky-blue bar */
+.moviesda-bar {
+  background-color: #1e88ce;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.08) 0px,
+      rgba(255, 255, 255, 0.08) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    linear-gradient(180deg, #32a5e4 0%, #1980c8 100%);
+}
+
+/* Rounded blue search CTA matching reference screenshot */
+.moviesda-cta-btn {
+  background: linear-gradient(180deg, #2798dc 0%, #0f6db8 100%);
+  box-shadow: 0 3px 10px rgba(15, 109, 184, 0.3);
+}
+
+.moviesda-cta-btn:hover {
+  background: linear-gradient(180deg, #1f89ca 0%, #0b5a99 100%);
+}
+
+.directory-link {
+  color: #1474b8;
+}
+
+.directory-link:hover {
+  color: #e11d74;
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

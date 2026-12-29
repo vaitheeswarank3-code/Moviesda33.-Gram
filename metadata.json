@@ -1,0 +1,6 @@
+{
+  "name": "Moviesda — Tamil Movies Directory",
+  "description": "Fast, mobile-first directory-style Tamil cinema and web series catalog with year archives, A-Z index, format guides, official streaming availability, and personal watchlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
